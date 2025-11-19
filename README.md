@@ -1,6 +1,7 @@
 # 📘 **Assignment-2: Counter Application**
 
 Welcome to **Assignment-2: Counter Application**, a simple and interactive React project where both a **Class Component** and a **Function Component** are showcased side-by-side to perform the same functionality — a counter application!
+##Deployed on VErcel link:- https://td-counter-application.vercel.app/
 
 ---
 
