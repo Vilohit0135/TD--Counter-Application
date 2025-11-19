@@ -4,7 +4,7 @@ Welcome to **Assignment-2: Counter Application**, a simple and interactive React
 
 
 ---
-##Deployed on VErcel link:- https://td-counter-application.vercel.app/
+Deployed on Vercel link:- https://td-counter-application.vercel.app/
 ---
 ## 🎯 **Project Objective**
 
